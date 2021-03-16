@@ -9,3 +9,11 @@
 ### Penusbmic Character Packs
 ![](https://img.itch.zone/aW1nLzQ0NjgzNjQucG5n/347x500/diCirV.png)  
 [Link to Assets](https://penusbmic.itch.io/)  
+
+### STRINGSTAR FIELDS
+![](https://img.itch.zone/aW1nLzMyMzM2ODgucG5n/original/IYYPby.png)  
+[Link to Assets](https://trixelized.itch.io/starstring-fields)  
+
+### STRINGSTAR FIELDS
+![](https://img.itch.zone/aW1nLzMyMzM2ODgucG5n/original/IYYPby.png)  
+[Link to Assets](https://trixelized.itch.io/starstring-fields)  
