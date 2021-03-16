@@ -7,3 +7,5 @@
   * Game-Mechanik: Rutschig
 * Mond
   * Game-Mechanik: Geringe Gravitation
+* Weltraum-Kolonie:
+  * Game-Mechanik: Player-Hub
