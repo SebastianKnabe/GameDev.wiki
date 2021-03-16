@@ -2,6 +2,7 @@
 * Erde
   * Game-Mechanik: Keine
 * Feuer-Planet
+  * Game-Mechanik: Lava/Feuer
 * Eis-Planet
   * Game-Mechanik: Rutschig
 * Mond
