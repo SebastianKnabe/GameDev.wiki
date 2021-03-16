@@ -1,5 +1,5 @@
 ### 240 Pixel art planets
-![](https://img.itch.zone/aW1hZ2UvNDg3ODQzLzI5Nzk3MDkucG5n/347x500/kjGl7X.png)  
+![](https://img.itch.zone/aW1hZ2UvODU1MTkyLzQ3OTc3MDUuZ2lm/347x500/4C0%2Flg.gif)  
 [Link to Assests](https://helianthus-games.itch.io/pixel-art-planets)
 
 ### Pixel art space backgrounds set
