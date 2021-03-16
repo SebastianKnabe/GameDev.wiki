@@ -7,5 +7,5 @@
 [Link to Assets](https://helianthus-games.itch.io/parallax-space-background)
 
 ### Penusbmic Character Packs
-![](https://img.itch.zone/aW1nLzQ0NjgzNjQucG5n/347x500/diCirV.png)
+![](https://img.itch.zone/aW1nLzQ0NjgzNjQucG5n/347x500/diCirV.png)  
 [Link to Assets](https://penusbmic.itch.io/)  
