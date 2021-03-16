@@ -5,3 +5,7 @@
 ### Pixel art space backgrounds set
 ![](https://img.itch.zone/aW1hZ2UvODE0OTA4LzUxMDI2NzEucG5n/347x500/n0gCdf.png)  
 [Link to Assets](https://helianthus-games.itch.io/parallax-space-background)
+
+###
+![](https://img.itch.zone/aW1nLzQ0NjgzNjQucG5n/347x500/diCirV.png)
+[Link to Assets](https://penusbmic.itch.io/)  
