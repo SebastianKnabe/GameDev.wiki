@@ -9,3 +9,9 @@
   * Game-Mechanik: Geringe Gravitation
 * Weltraum-Kolonie:
   * Game-Mechanik: Player-Hub
+
+## Erde
+## Feuer-Planet
+## Eis-Planet
+## Mond / WasserPlanet
+## Weltraum-Kolonie / Playerhub
