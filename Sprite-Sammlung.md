@@ -14,6 +14,6 @@
 ![](https://img.itch.zone/aW1nLzMyMzM2ODgucG5n/original/IYYPby.png)  
 [Link to Assets](https://trixelized.itch.io/starstring-fields)  
 
-### STRINGSTAR FIELDS
+### Metroidvania
 ![](https://img.itch.zone/aW1nLzE1OTMyNDIucG5n/original/GSFQ2J.png)  
 [Link to Assets](https://s4m-ur4i.itch.io/2d-metroidvania-tileset-16x16)  
