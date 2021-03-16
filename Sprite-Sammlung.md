@@ -2,6 +2,11 @@
 ![](https://img.itch.zone/aW1hZ2UvODU1MTkyLzQ3OTc3MDUuZ2lm/347x500/4C0%2Flg.gif)  
 [Link to Assests](https://helianthus-games.itch.io/pixel-art-planets)
 
+### Pixel Planet Generator
+![](https://img.itch.zone/aW1hZ2UvODIxMDAzLzUxOTc3NTYucG5n/347x500/kJi0vI.png)  
+[Link to Assests](https://deep-fold.itch.io/pixel-planet-generator)
+
+
 ### Pixel art space backgrounds set
 ![](https://img.itch.zone/aW1hZ2UvODE0OTA4LzUxMDI2NzEucG5n/347x500/n0gCdf.png)  
 [Link to Assets](https://helianthus-games.itch.io/parallax-space-background)
