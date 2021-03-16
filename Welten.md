@@ -11,6 +11,12 @@
   * Game-Mechanik: Player-Hub
 
 ## Erde
+* Einfache Gegner
+* Quest Teile einsammeln
+
+### Design
+
+
 ## Feuer-Planet
 ## Eis-Planet
 ## Mond / WasserPlanet
