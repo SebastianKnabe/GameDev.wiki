@@ -26,9 +26,9 @@ Zerstörbare Blocks
 BossGegner: Erstes Level - Basti
    * Lebensbalken ala Dark Souls
    * Magier:
-   * 1. Attack/Phase: Spawnt kleine Gegner, die Magier immun machen
-   * 2. Attack/Phase: schießt Projektil
-   * 3. Phase: Beide Angriffe, Enrage
+   * 1 Attack/Phase: Spawnt kleine Gegner, die Magier immun machen
+   * 2 Attack/Phase: schießt Projektil
+   * 3 Phase: Beide Angriffe, Enrage
 
 
 Optionen:
