@@ -4,7 +4,7 @@
 ### Scriptable Object "QuestLog"
 Enthält Liste mit Quests
 
-### Scriptable Object "Quest"
+### Scriptable Object "Quest" - Parent
 **Attribute**
 * String "Questtitel"
 * String "Questbeschreibung"
@@ -16,3 +16,9 @@ Enthält Liste mit Quests
 **Methoden**
 * ToString()
 * FortschrittToString()
+* CheckQuestfortschritt
+
+### Kinderklassen von Quests
+* Normale/Einfache Quest "Gehe zu X"
+* Sammelquest "Sammle X Item"
+* Killquest "Erledige Gegner X mal"
