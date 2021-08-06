@@ -11,7 +11,7 @@ Enthält Liste mit Quests
 * String? "Questfortschritt"
 * bool "istErledigt"
 * Int "Geldbelohnung"
-* List<Items> "Itembelohnung"
+* Liste von Items "Itembelohnung"
 
 **Methoden**
 * ToString()
