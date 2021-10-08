@@ -18,6 +18,7 @@
 
 
 ## Feuer-Planet
-## Eis-Planet
+## Eis-Planet Frivis
+
 ## Mond / WasserPlanet
 ## Weltraum-Kolonie / Playerhub
